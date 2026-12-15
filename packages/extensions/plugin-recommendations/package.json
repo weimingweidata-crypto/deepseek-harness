@@ -60,7 +60,7 @@
     "@deepseek-ai/dsh-session-data-persisted": "workspace:*"
   },
   "dependencies": {
-    "zod": "4.6.6",
+    "zod": "4.6.7",
     "@deepseek-ai/dsh-client-ui-plugin-recommendations": "workspace:*",
     "@deepseek-ai/dsh-action-cards": "workspace:*",
     "@deepseek-ai/dsh-client-ui-action-cards": "workspace:*",
